@@ -1,0 +1,6 @@
+# Bundle patch: mount the user-level MCP config auto-sync plugin.
+# Sources default to ZCode's ~/.zcode/cli/config.json; override per-server
+# behavior from your profile's own cordis.patch.yml by targeting this id.
+- insert:
+    - id: user-mcp-sync
+      name: dsh-user-mcp-sync
